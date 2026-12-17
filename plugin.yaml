@@ -1,0 +1,5 @@
+name: persistent-mode
+version: 1.0.0
+author: mikhaelcd
+description: Opt-in per-conversation follow-through and a bounded verification pass after edits.
+provides_hooks: [pre_llm_call, pre_verify]
